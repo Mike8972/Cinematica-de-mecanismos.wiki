@@ -1,4 +1,4 @@
-import numpy as np
+`import numpy as np
 import math
 
 #Solo se va aplicar si tiene una fijacion paralela ( la base tiene que estar en 0 gradoas )
@@ -140,4 +140,4 @@ teta3r = round (tetaa3,4)
 
 print ("Teta 3 = ",teta3r)
 
-print ("Teta 3 prima = ",tetac3)
+print ("Teta 3 prima = ",tetac3)`
